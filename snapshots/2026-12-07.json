@@ -1,0 +1,151 @@
+{
+  "activity": {
+    "commits_30d": 0,
+    "contributors_total": 2,
+    "issues_closed_30d": 0,
+    "issues_opened_30d": 0,
+    "prs_merged_30d": 0,
+    "prs_opened_30d": 0
+  },
+  "collected_at": "2026-12-07T13:25:39Z",
+  "date": "2026-12-07",
+  "errors": [],
+  "meta": {
+    "archived": false,
+    "created_at": "2026-07-08T12:50:19Z",
+    "default_branch": "main",
+    "fork": false,
+    "open_issues": 0,
+    "pushed_at": "2026-12-06T11:54:21Z",
+    "size_kb": 320
+  },
+  "popularity": {
+    "forks": 0,
+    "stars": 0,
+    "subscribers": 1,
+    "watchers": 0
+  },
+  "releases": [],
+  "repo": "biterik/mc-sites-lammps",
+  "schema_version": 1,
+  "traffic": {
+    "clones": {
+      "2026-11-23": {
+        "count": 14,
+        "uniques": 9
+      },
+      "2026-11-24": {
+        "count": 11,
+        "uniques": 7
+      },
+      "2026-11-25": {
+        "count": 7,
+        "uniques": 5
+      },
+      "2026-11-26": {
+        "count": 14,
+        "uniques": 9
+      },
+      "2026-11-27": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-11-28": {
+        "count": 3,
+        "uniques": 3
+      },
+      "2026-11-29": {
+        "count": 14,
+        "uniques": 9
+      },
+      "2026-11-30": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-01": {
+        "count": 12,
+        "uniques": 8
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-03": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-04": {
+        "count": 13,
+        "uniques": 10
+      },
+      "2026-12-05": {
+        "count": 3,
+        "uniques": 3
+      },
+      "2026-12-06": {
+        "count": 23,
+        "uniques": 12
+      }
+    },
+    "paths": [],
+    "referrers": [],
+    "views": {
+      "2026-11-23": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-24": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  }
+}
